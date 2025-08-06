@@ -248,3 +248,4 @@ For support and questions:
 ---
 
 **Built with ❤️ using Laravel 12, Tailwind CSS, Alpine.js, and Boxicons**
+# web-latihan-nabil
